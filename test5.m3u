@@ -1,58 +1,35 @@
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz"
-# 日本民放 + BS 完整版 —— 2026-10-11 验活：15 台正常；日テレ原 mov3 链 404，已换 tvivu 新签名源（srv1.pxfy.dev，有效期至 10-12 11:58，需每日刷新）；BS-TBS 原源 offline，已换候补源
-# 地上波五大 + TOKYO MX1 + BS民放 + NHK World + Weathernews
-# 注意：tvtvu 已改用每日签名的代理源（/api/channels/{slug}/streams，需 XHR 头），不再直接给 mov3 直链；抓取方式见备忘
-
-#EXTINF:-1 tvg-id="JOAXDTV.jp" group-title="Japan | Terrestrial",日本テレビ
-# tvivu: jp-2
-https://srv1.pxfy.dev/?u=0KO6lzRt7Hsn3sdkyFlxRm1M6MfixSuSI48zxtfDMpILDseXKVzOZiFzFpNB8JIoaVy3V0ZyA405v6z2dtHHRqO5Uw&exp=1792361390&sig=b089008e57244fd442de7e6c9b12856eadad097827d2c089c1e32a8623f98556
-
-#EXTINF:-1 tvg-id="JOEXDTV.jp" group-title="Japan | Terrestrial",テレビ朝日
-https://tvasahi.mov3.co/hls/tvasahi.m3u8
-
-#EXTINF:-1 tvg-id="JORXDTV.jp" group-title="Japan | Terrestrial",TBSテレビ
-https://tbs5.mov3.co/hls/tbs.m3u8
-
-#EXTINF:-1 tvg-id="JOTXDTV.jp" group-title="Japan | Terrestrial",テレビ東京
-https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
-
-#EXTINF:-1 tvg-id="JOCXDTV.jp" group-title="Japan | Terrestrial",フジテレビ
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-
-#EXTINF:-1 group-title="Japan | Terrestrial",TOKYO MX1
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-tokyomx-cmaf-rakutenjp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BSAsahi.jp" group-title="Japan | BS",BS朝日
-# tvivu: bs-jp
-https://srv3.pxfy.dev/?u=wy4E1-OMWkSibTi_a1wr5pSHUhRNOjp3-I1bV2N9so9tumV70FNkHA6fix3NajEdAsRIrYxhFNaL4IkkC1o7KWoqyTAoLtjBeH63oQk67IpS20klUjk&exp=1792275384&sig=66ef218a48862d450c948d2535fadf2c7691d9f7209cad294f908d138be7b9ff
-
-#EXTINF:-1 tvg-id="BSTBS.jp" group-title="Japan | BS",BS-TBS
-# tvivu: bs-tbs
-https://srv3.pxfy.dev/?u=3UCaVjyjxqLjpwmI5fInH8dRKDEj9C6KbHNa5XKobcT3Mc_oqpxhv1C7s44udV56x0sCTpBJkU8lUVibQ8k2La47Hu9dkzoAAeuC_zzHdx0DxiIEcfM&exp=1792275385&sig=533307f41efd6c58d110accb35ceb139a47c5a1ee339e462be6d33b343017031
-
-#EXTINF:-1 tvg-id="BSFuji.jp" group-title="Japan | BS",BSフジ
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs06#.m3u8
-
-#EXTINF:-1 tvg-id="BSTVTokyo.jp" group-title="Japan | BS",BSテレ東
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs05#.m3u8
-
-#EXTINF:-1 tvg-id="BS10スターチャンネル.jp" group-title="Japan | BS",BS10スターチャンネル
-# tvivu: bs10-jp
-https://srv3.pxfy.dev/?u=gy_Q3Y8NNjBmGOOKiptvGa6eHafysmIQJJRcL5U1d20gjvIkcqKAKqR0NBqRJ9iCsNybVQctU0L51QDba-WuScquqJuNHxMrg-YloQGsCQSP5GfHkpg&exp=1792275386&sig=aeea7a8b02f96af327567fd28d9b57962bd0605c01a7ccedde7593e8748f4b1f
-
-#EXTINF:-1 tvg-id="NHKBS.jp" group-title="Japan | BS",NHK BS
-# tvivu: nhk-bs
-https://srv3.pxfy.dev/?u=PxyZlZElFFlQ9GiXtohLKcdkxkHpeY2nDR1R7jw7vwYRkO8ii-o38bTZ987v36MDBlEYgzID61tn0ElLY9bjO4QFg0U-h1UYS3slLARegkOGKiWmCN4&exp=1792275389&sig=609d827655a8ada27ed74441d29ed52afc700ff6308a174a749bfcb3e534be1e
-
-#EXTINF:-1 tvg-id="WOWOWPrime.jp" group-title="Japan | BS",WOWOWプライム
-# tvivu: wowow-jp
-https://srv3.pxfy.dev/?u=KkuielG1smYg0TEpEB2I106DcbpU5aMtVt3RBDi3NFCwVwSEYNwyxX2Rd27yb9hhR6IhWu7Jfc3whv9tJ2OplBVo9fKhaFgKCyh3Nvd5WWpx_mKFxqI&exp=1792275390&sig=5d651ad01d4b04c9975267c354978a83f70e38a88c2aa42a6db42620d08c18dc
-
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" group-title="Japan | NHK",NHK World-Japan
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-
-#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" group-title="Japan | NHK",NHK World Premium
-https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-
-#EXTINF:-1 tvg-id="Weathernews.jp@SD" group-title="Japan | News & Weather",Weathernews
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTM3U
+# 美英经典频道 - 用户筛选版 (自动刷新)
+# 16 个台, 来源: hacks.tools eng.m3u + Free-TV (BBC News)
+#EXTINF:-1 tvg-name="HBO" group-title="美国娱乐",HBO
+http://tvsen7.aynascope.net/hbo/index.m3u8
+#EXTINF:-1 tvg-name="HBO Hits" group-title="美国娱乐",HBO Hits
+http://tvsen7.aynascope.net/hbo2/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="美国娱乐",Cinemax
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 tvg-name="MoreMax" group-title="美国娱乐",MoreMax
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 tvg-name="Starz" group-title="美国娱乐",Starz
+http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-name="Starz Comedy" group-title="美国娱乐",Starz Comedy
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-name="AMC" group-title="美国娱乐",AMC
+http://41.205.93.154/AMC/index.m3u8
+#EXTINF:-1 tvg-name="BBC America" group-title="美国娱乐",BBC America
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+#EXTINF:-1 tvg-name="IFC" group-title="美国娱乐",IFC
+http://23.237.104.106:8080/USA_IFC/index.m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="美国新闻",CNN
+https://tvsen6.aynaott.com/cnn/index.m3u8
+#EXTINF:-1 tvg-name="CNN International" group-title="美国新闻",CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-name="Fox News" group-title="美国新闻",Fox News
+https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="美国新闻",Bloomberg
+http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+#EXTINF:-1 tvg-name="HLN" group-title="美国新闻",HLN
+http://23.237.104.106:8080/USA_HLN/index.m3u8
+#EXTINF:-1 tvg-name="Newsmax" group-title="美国新闻",Newsmax
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+#EXTINF:-1 tvg-name="BBC News" group-title="英国新闻",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
